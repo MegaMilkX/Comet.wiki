@@ -4,7 +4,7 @@ Post-processes are bound to render targets
 //Get the default render target
 RenderTarget* rt = renderer->GetRenderTarget();
 //Create the post-process object
-PostProcess* pp = renderer->CreatePostProcess();
+PostProcess* pp = rt->CreatePostProcess();
 //
-rt->SetPostProcess(pp);
+pp->SetMaterial(new Material("screen.glsl"));
 ----
