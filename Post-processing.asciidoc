@@ -1,3 +1,4 @@
+Post-processes are bound to render targets
 [source, cpp]
 ----
 //Get the default render target
