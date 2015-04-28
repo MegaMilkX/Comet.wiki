@@ -1,1 +1,22 @@
 A brief example on how to setup deferred shading.
+[source, cpp]
+----
+//First, create a custom render target for your world camera
+//By default, the first camera created will be linked to
+//default render target, which can't be post processed
+RenderTarget* renderTarget = new RenderTarget(1280, 720);
+renderTarget->CreateImageBuffer("diffuse");
+renderTarget->CreateImageBuffer("position");
+renderTarget->CreateImageBuffer("normal", Texture2D::NORM);
+
+//Create a post process for this render target, which will combine all of its outputs
+pp = renderTarget->CreatePostProcess(new Material("data\\shaders\\screen.glsl"));
+//Set its output to default render target
+pp->SetOutput(renderer->GetRenderTarget());
+
+camera = CreateEntity();
+camera->AddComponent(renderer->GetRoot()->CreateNode());
+camera->AddComponent(new Camera());
+//
+camera->GetComponent<Camera>()->SetRenderTarget(renderTarget);
+----
