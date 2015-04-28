@@ -1,1 +1,1 @@
-A brief example on how to do deferred shading.
+A brief example on how to setup deferred shading.
