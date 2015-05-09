@@ -1,4 +1,7 @@
-`Comet::Core core;`
-`core.Init();`
+[source, cpp]
+----
+Comet::Core core;
+core.Init();
 
-`core.SceneRoot();`
+core.SceneRoot();
+----
