@@ -1,6 +1,6 @@
 First thing you need to do is instantiate a Comet core object.
 This is the thing that ties all sub-systems together: Renderer, Physics, Input, Sound.
-It also contains the main scene graph.
+It also contains your scene graph.
 [source, cpp]
 ----
 Comet::Core core;
