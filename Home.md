@@ -1,4 +1,4 @@
-### Welcome to the Comet wiki!<br/>
+### Welcome to the Comet Game Engine wiki!<br/>
 **BEWARE!** This game "engine" is not suited for use (_yet_)!<br/>
 This wiki exists only so I could lay out the existing and supposed architecture for myself.<br/><br/>
 1. [Setting up](#)<br/>
