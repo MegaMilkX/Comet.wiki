@@ -1,5 +1,5 @@
 ### Welcome to the Comet wiki!<br/>
-*BEWARE!* This game "engine" is not suited for use _yet_!<br/>
+**BEWARE!** This game "engine" is not suited for use (_yet_)!<br/>
 This wiki exists only so I could lay out the existing and supposed architecture for myself.<br/>
 1. [Setting up](#)<br/>
 2. [Post-processing](https://github.com/MegaMilkX/Comet/wiki/Post-processing)<br/>
