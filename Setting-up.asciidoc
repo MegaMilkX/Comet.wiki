@@ -1,7 +1,19 @@
+First thing you need to do is instantiate a Comet core object.
+This is the thing that ties all sub-systems together: Renderer, Physics, Input, Sound.
+It also contains the main scene graph.
 [source, cpp]
 ----
 Comet::Core core;
+----
+TODO: Why we need .Init()? It's useless. Should get rid of it. Also add some options to the initialization step. (Like an ability to supply an output window for rendering)
+[source, cpp]
+----
 core.Init();
-
-core.SceneRoot();
+----
+Next step is to create some objects for the game scene.
+[source, cpp]
+----
+Comet::Node* node = core.SceneRoot()->CreateNode();
+node->AddComponent(new Mesh);
+node->CreateNode();
 ----
