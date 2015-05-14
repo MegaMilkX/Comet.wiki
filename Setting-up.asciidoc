@@ -14,6 +14,6 @@ Next step is to create some objects for the game scene.
 [source, cpp]
 ----
 Comet::Node* node = core.SceneRoot()->CreateNode();
-node->AddComponent(new Mesh);
+node->NewComponent<Mesh>();
 node->CreateNode();
 ----
